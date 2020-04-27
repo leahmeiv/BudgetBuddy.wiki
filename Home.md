@@ -1,1 +1,1 @@
-Welcome to the BudgetBuddy wiki!
+### BudgetBuddy
